@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Neon Rift</title><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<style>html,body{margin:0;height:100%;background:#05020f;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;font-family:"Arial Black",Impact,system-ui,sans-serif;color:#fff}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+#hud{position:fixed;top:0;left:0;right:0;padding:14px 18px;display:flex;justify-content:space-between;pointer-events:none;text-shadow:0 0 12px #ff2d95}
+#sc{font-size:clamp(28px,6vw,54px);font-style:italic}#cb{color:#39f6ff;font-size:clamp(14px,2.4vw,22px);text-shadow:0 0 10px #39f6ff;min-height:1.3em}#bst{font-size:14px;text-align:right;opacity:.85}
+#ov{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(#0000,#05020fcc);padding:20px}
+h1{margin:0;font-size:clamp(44px,11vw,120px);font-style:italic;background:linear-gradient(90deg,#39f6ff,#ff2d95);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px #ff2d9588)}
+p{margin:.4em 0;font-family:system-ui,sans-serif;font-weight:600;font-size:clamp(14px,2.6vw,22px);color:#d9ccff}
+#go{margin-top:22px;font-size:clamp(20px,4vw,34px);color:#05020f;background:#39f6ff;padding:.45em 1.4em;border-radius:999px;box-shadow:0 0 30px #39f6ff;animation:b 1s infinite alternate}
+@keyframes b{to{transform:scale(1.07)}}</style></head><body><canvas id="c"></canvas>
+<div id="hud"><div><div id="sc"></div><div id="cb"></div></div><div id="bst"></div></div>
+<div id="ov"><h1 id="t"></h1><p id="s1"></p><p id="s2"></p><div id="go"></div></div><script src="game.js"></script></body></html>
